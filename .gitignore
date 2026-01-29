@@ -1,2 +1,31 @@
-node_modules
-node_modules
+# Sensitive files
+.env
+*.pem
+*.key
+*.crt
+
+# Secrets
+secret.json
+secrets.yml
+
+# Temporary files
+*.tmp
+*.log
+
+# Build directories
+/build/
+dist/
+bin/
+obj/
+
+# Dependency directories
+/node_modules/
+vendor/
+
+# Build artifacts
+*.class
+*.exe
+*.dll
+*.o
+*.out
+*.a
